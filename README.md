@@ -16,14 +16,7 @@ Transactions
 У некоторых команд в исходном DATA нет записей состава. Для таких команд программа не должна выдумывать отсутствующие слоты.
 Сохранение пользовательского ростера
 Для проверенного shadPS4 savedata-профиля программа учитывает комплект:
-CUSAXXXXX/
- RosterCustomX/
-     DATA
-     INDEX
-     NAME
-    sce_sys/
-        param.sfo
-         icon0.png
+CUSAXXXXX/RosterCustomX/DATA, INDEX, NAME, sce_sys/param.sfo, icon0.png
 - Новый DATA проверяется повторным разбором контейнера, LZ4 и T3DB.
 - INDEX синхронизируется с длиной DATA; в наблюдаемой структуре RosterCustom0 обновляются соответствующие поля размера.
 - NAME и содержимое sce_sys/param.sfo сохраняются; param.sfo используется для проверки Title ID, каталога и лимита сохранения.
